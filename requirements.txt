@@ -1,0 +1,10 @@
+streamlit
+matplotlib
+seaborn
+pandas
+numpy
+openpyxl
+pillow
+torch
+torchvision
+torchattacks

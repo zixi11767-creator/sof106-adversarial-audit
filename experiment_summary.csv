@@ -1,0 +1,11 @@
+Model,Attack,Defense,Accuracy (%),Latency (s)
+CustomCNN,Clean (Baseline),None,99.34,7.01
+CustomCNN,FGSM (Single-step),None,31.16,2.61
+CustomCNN,PGD (Multi-step),None,0.0,12.8
+ResNet18,Clean (Baseline),None,98.88,9.43
+ResNet18,FGSM (Single-step),None,17.23,28.92
+ResNet18,PGD (Multi-step),None,0.0,794.53
+CustomCNN,FGSM,Gaussian Blur,11.12,
+CustomCNN,FGSM,JPEG Compression,10.98,
+ResNet18,FGSM,Gaussian Blur,9.8,
+ResNet18,FGSM,JPEG Compression,9.8,
